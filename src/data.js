@@ -144,6 +144,8 @@ window.PORTFOLIO_DATA = {
     "self-listening-circuit": {
       "title": "自己聴取回路",
       "titleEn": "Self-hearing Circuit",
+      "descriptionJa": "周囲の音を取り込み4台のスピーカーが駆動する。\n\n各スピーカーのコーンに置かれた圧電素子は振動を動力源として電気信号を生み出す。フィードバックし続けるように調整されたシステムは外界の音に影響されながら音を微細に変化させ続ける。\n\n「聞く」という行為は無機質に模倣され、作品と鑑賞者との境界を曖昧にする。",
+      "descriptionEn": "Ambient sound is picked up and used to drive four loudspeakers.\n\nPiezoelectric elements placed on the cones of the loudspeakers generate electrical signals from their vibrations. Tuned to sustain feedback, the system continuously produces subtle changes in sound under the influence of sounds from its surroundings.\n\nThe act of listening is mimicked by an inanimate system, blurring the boundary between the work and its audience.",
       "exhibition": {"dates":"2026.01.24–01.25","hours":"10:00–17:00","venue":["九州大学大橋キャンパス"]},
       "genre": "sound-art",
       "image": "assets/works/self-listening-circuit/01.jpg",
@@ -155,6 +157,9 @@ window.PORTFOLIO_DATA = {
     },
     "soil-with-prototype": {
       "title": "Soil with",
+      "descriptionJa": "土を用いたフィードバックシステムの試作。",
+      "descriptionEn": "A prototype of a feedback system incorporating soil.",
+      "exhibition": {"dates":"2026.05.03–05.04","event":"ANIMA production 春季展示会「intro」"},
       "genre": "sound-art",
       "image": "assets/works/soil-with/01.jpg",
       "media": [
@@ -164,6 +169,7 @@ window.PORTFOLIO_DATA = {
     },
     "no-name-sound": {
       "title": "NO NAME SOUND",
+      "descriptionEn": "Ian Hacking argued that classification through names and categories does more than describe its subjects: it also acts upon what is classified, changing its very nature.\n\nIn contemporary music, genre names, preset names, and sample names are subdivided to an excessive degree and circulate widely. Names originally assigned to identify sounds and fix their identities gradually obscure their referents as they are reinterpreted, shared, and disseminated. The names themselves take precedence, while what they actually refer to can no longer be uniquely determined.\n\nNaming is intended to clarify the boundaries of its subjects. Yet as names repeatedly pass through the filter of human interpretation, they destabilize those boundaries rather than fixing them.\n\nIn this work, a powerful flash of light embodies this effect of naming. Through contrasts of light and darkness, the flash momentarily reveals the boundaries of the space. The light, however, is obstructed and dispersed by the presence and intervention of visitors, becoming indistinct. The resulting fluctuations in these boundaries are translated into sound, which in turn is fed back into the apparatus as faint light.\n\nThrough light and sound, NO NAME SOUND presents the moment when what was meant to be fixed by a name instead emerges as an unstable boundary.",
       "descriptionJa": "Ian Hackingは、名称やカテゴリーによる分類が、対象を単に説明するだけでなく、分類された対象そのものに作用し、そのあり方を変化させていくと考えた。\n\n現代の音楽シーンでは、ジャンル名、プリセット名、サンプル名などが過剰に細分化され、流通している。音を固定し、識別するために与えられたはずの名前は、再解釈され、共有され、拡散されるなかで、次第にその指示対象を曖昧にしていく。名前だけが先行し、それが実際に何を指しているのかは、もはや一意には定まらない。\n\n名づけは本来、対象の境界を明確にするために行われる。しかし、人というフィルターを通り続けることで、名前は対象を固定するどころか、むしろその境界を不安定にする。\n\n本作では、このような名づけの作用を、強力なフラッシュとして扱う。フラッシュは明暗によって空間の境界を一瞬浮かび上がらせる。しかし、その光は観客の介入によって遮られ、分散し、不明瞭になる。そこに生じる境界の揺らぎは音へと変換され、さらに微弱な光として装置へ還元される。\n\nNO NAME SOUNDは、名前によって固定されるはずだったものが、むしろ不安定な境界として現れる瞬間を、光と音によって提示する。",
       "exhibition": {"dates":"2026.06.17–06.21","hours":"11:00–19:00（最終日は16:00まで）","venue":["Artist Cafe Fukuoka（スタジオ2）"],"event":"ACF Open Call Program","admission":"入場無料"},
       "genre": "sound-art",
