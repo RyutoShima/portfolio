@@ -154,7 +154,7 @@ window.PORTFOLIO_DATA = {
       ]
     },
     "soil-with-prototype": {
-      "title": "soil with",
+      "title": "Soil with",
       "genre": "sound-art",
       "image": "assets/works/soil-with/01.jpg",
       "media": [
