@@ -20,7 +20,8 @@ window.PORTFOLIO_DATA = {
         "self-amplifier-reexhibition",
         "self-listening-circuit",
         "soil-with-prototype",
-        "no-name-sound"
+        "no-name-sound",
+        "eh"
       ]
     },
     "music": {
@@ -35,7 +36,9 @@ window.PORTFOLIO_DATA = {
       "works": [
         "ozm-sis-vol-3",
         "pulse",
-        "flow-er-live"
+        "flow-er-live",
+        "tsu-chi",
+        "tsu-chi-vol-2"
       ]
     },
     "instrument-digital": {
@@ -49,8 +52,10 @@ window.PORTFOLIO_DATA = {
     "instrument-analog": {
       "label": "Instrument(Analog)",
       "works": [
-        "in-progress",
-        "soil-module"
+        "rcco",
+        "rco",
+        "rcf",
+        "fco"
       ]
     },
     "plugin": {
@@ -69,8 +74,10 @@ window.PORTFOLIO_DATA = {
     "synth": {
       "label": "Instrument(Analog)",
       "works": [
-        "in-progress",
-        "soil-module"
+        "rcco",
+        "rco",
+        "rcf",
+        "fco"
       ]
     }
   },
@@ -208,13 +215,33 @@ window.PORTFOLIO_DATA = {
       "title": "Your",
       "genre": "instrument-digital"
     },
-    "in-progress": {
-      "title": "In Progress",
+    "rcco": {
+      "title": "RCCO",
       "genre": "instrument-analog"
     },
-    "soil-module": {
-      "title": "Soil Module",
+    "rco": {
+      "title": "RCO",
       "genre": "instrument-analog"
+    },
+    "rcf": {
+      "title": "RCF",
+      "genre": "instrument-analog"
+    },
+    "fco": {
+      "title": "FCO",
+      "genre": "instrument-analog"
+    },
+    "eh": {
+      "title": "えっ？",
+      "genre": "sound-art"
+    },
+    "tsu-chi": {
+      "title": "Tsu-Chi",
+      "genre": "live-set"
+    },
+    "tsu-chi-vol-2": {
+      "title": "Tsu-Chi vol.2",
+      "genre": "live-set"
     },
     "flow-er-design": {
       "title": "Flow+er",
