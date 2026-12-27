@@ -255,3 +255,16 @@ a:focus-visible { outline: 1px solid var(--fg); outline-offset: 5px; }
   .site-layout { padding-inline: 16px; }
   .work-grid, .nav-subgroup { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Research: year-grouped publications, separate from the Works galleries. */
+.research-sections { max-width: 48rem; display: grid; gap: 38px; }
+.research-year { min-width: 0; }
+.research-paper { padding: 17px 0 24px; border-top: 1px solid #333; overflow-wrap: anywhere; }
+.research-paper + .research-paper { margin-top: 8px; }
+.research-paper-title { margin: 0 0 6px; font-size: 19px; font-weight: 500; line-height: 1.6; }
+.research-paper-en { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+.research-authors { margin: 16px 0 4px; font-size: 15px; }
+.research-authors span { display: inline; }
+.research-citation { margin: 2px 0; font-size: 14px; color: var(--muted); }
+.research-links { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 14px; }
+.research-links .external-link { font-size: 14px; }
