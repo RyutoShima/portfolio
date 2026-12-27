@@ -139,3 +139,10 @@ macOS/Linuxでは `py` を `python3` に置き換えます。
 1. PROJECT_GUIDE.md：共通運用ルール。
 2. PROJECT_BRIEF.md：最新仕様・素材対応。
 3. CODEX_HANDOFF.md：実装状況・調整値・次の確認。
+
+## Research（論文・研究発表）
+ 
+- 共通ナビゲーションのWorksとContactの間に、独立した `Research` を追加。
+- `research.html` に年別のセクションを作り、論文ごとに `article.research-paper` を追加します。題名（日英）、著者、掲載誌・巻号・ページ、発表日・研究会名、PDFや外部掲載ページへのリンクを、確認できた情報のみ掲載します。年は新しいものを上にします。
+- 最初の掲載は第64回JSSA研究会（2026）の創作ノート。PDFはJSSA公式公開版へ直接リンクし、リポジトリには複製しません。
+- 作品一覧・作品データは変更しません。
