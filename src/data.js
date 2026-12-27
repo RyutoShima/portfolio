@@ -38,7 +38,8 @@ window.PORTFOLIO_DATA = {
         "pulse",
         "flow-er-live",
         "tsu-chi",
-        "tsu-chi-vol-2"
+        "tsu-chi-vol-2",
+        "jigoe"
       ]
     },
     "instrument-digital": {
@@ -247,6 +248,10 @@ window.PORTFOLIO_DATA = {
     },
     "tsu-chi-vol-2": {
       "title": "Tsu-Chi vol.2",
+      "genre": "live-set"
+    },
+    "jigoe": {
+      "title": "地声-JIGOE-",
       "genre": "live-set"
     },
     "flow-er-design": {
