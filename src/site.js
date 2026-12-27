@@ -42,6 +42,10 @@
   });
   nav.appendChild(sub);
 
+  const research = link("Research", "research.html", "nav-top latin");
+  if (filename === "research.html") research.setAttribute("aria-current", "page");
+  nav.appendChild(research);
+
   const contact = link("Contact", "contact.html", "nav-top latin");
   if (filename === "contact.html") contact.setAttribute("aria-current", "page");
   nav.appendChild(contact);
