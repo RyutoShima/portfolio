@@ -46,6 +46,10 @@
   if (filename === "research.html") research.setAttribute("aria-current", "page");
   nav.appendChild(research);
 
+  const annual = link("Annual Review", "annual.html", "nav-top latin");
+  if (filename === "annual.html") annual.setAttribute("aria-current", "page");
+  nav.appendChild(annual);
+
   const contact = link("Contact", "contact.html", "nav-top latin");
   if (filename === "contact.html") contact.setAttribute("aria-current", "page");
   nav.appendChild(contact);
