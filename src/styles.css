@@ -269,51 +269,26 @@ a:focus-visible { outline: 1px solid var(--fg); outline-offset: 5px; }
 .research-links { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 14px; }
 .research-links .external-link { font-size: 14px; }
 
-/* Annual Review: documentary photographs and a responsive chronological archive. */
-.annual-page { max-width: 1070px; }
-.annual-year { margin: 0 0 72px; }
-.annual-year-header { display: grid; grid-template-columns: minmax(180px, .8fr) minmax(220px, 1fr); gap: 36px; align-items: end; margin: 6px 0 28px; }
-.annual-year-title { margin: 0; font-size: clamp(76px, 10vw, 146px); line-height: .85; font-weight: 500; letter-spacing: -.07em; }
-.annual-year-header p { max-width: 32em; margin: 0; color: #d0d0d0; font-size: 15px; line-height: 1.95; overflow-wrap: anywhere; }
-.annual-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 52px; }
-.annual-photo { display: block; min-width: 0; }
-.annual-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: left top; background: #000; }
-.annual-photo span { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
-.annual-photo:hover span { color: var(--fg); text-decoration: underline; text-underline-offset: 4px; }
-.annual-content { max-width: 55rem; }
-.annual-production { margin: 0 0 52px; border-block: 1px solid #3a3a3a; padding: 22px 0 25px; }
-.annual-section-label { margin: 0 0 12px; color: var(--muted); font-size: 13px; font-weight: 400; }
-.annual-production h4, .annual-entry h4 { margin: 0 0 7px; font-size: 18px; line-height: 1.55; font-weight: 500; overflow-wrap: anywhere; }
-.annual-production p, .annual-entry p { margin: 0; color: #c6c6c6; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
-.annual-module-links, .annual-entry-links { display: flex; flex-wrap: wrap; gap: 7px 18px; }
-.annual-module-links { margin: 16px 0 0; }
-.annual-module-links a { border: 1px solid #555; padding: 4px 12px; font-size: 14px; }
-.annual-module-links a:hover { border-color: #fff; }
-.annual-entry-links { margin-top: 10px; }
-.annual-entry-links a { font-size: 12px; color: #d6d6d6; text-decoration: underline; text-underline-offset: 4px; }
-.annual-entry-links a:hover { color: #fff; }
-.annual-month { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 24px; border-top: 1px solid #333; padding: 22px 0 30px; }
-.annual-month-heading { margin: 0; font-weight: 400; line-height: 1; }
-.annual-month-number { display: block; font-size: 36px; letter-spacing: -.045em; }
-.annual-month-name { display: block; margin: 8px 0 0; color: var(--muted); font-size: 12px; }
-.annual-entries { min-width: 0; }
-.annual-entry + .annual-entry { margin-top: 24px; padding-top: 24px; border-top: 1px solid #262626; }
-.annual-entry-meta { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 16px; row-gap: 4px; color: var(--muted); font-size: 12px; margin: 0 0 7px; }
-.annual-entry-meta time { color: #ddd; font-variant-numeric: tabular-nums; }
-.annual-category { color: #aaa; }
+/* Annual Review: compact chronological activity records. */
+.annual-page { max-width: 52rem; }
+.annual-year + .annual-year { margin-top: 48px; }
+.annual-year-title { font-size: 26px; margin-bottom: 18px; }
+.history-list.annual-list { gap: 0; border-bottom: 1px solid #333; }
+.annual-list li { grid-template-columns: 92px minmax(0, 1fr); gap: 20px; padding: 11px 0; align-items: baseline; }
+.annual-list li.annual-month-start { border-top: 1px solid #333; padding-top: 15px; }
+.annual-list li:has(+ .annual-month-start) { padding-bottom: 15px; }
+.annual-list .history-date { font-variant-numeric: tabular-nums; color: #bcbcbc; }
+.annual-event-title { display: block; font-size: 16px; font-weight: 500; line-height: 1.55; overflow-wrap: anywhere; }
+.annual-list .history-detail { margin-top: 3px; line-height: 1.6; }
+.annual-title-link:hover, .annual-links a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.annual-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 4px; color: #aaa; font-size: 12px; }
+.annual-links a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 760px) {
-  .annual-year-header { grid-template-columns: minmax(0, 1fr); gap: 19px; margin-bottom: 24px; }
-  .annual-year-title { font-size: clamp(76px, 22vw, 112px); }
-  .annual-photos { gap: 8px; margin-bottom: 36px; }
-  .annual-photo span { font-size: 11px; }
-  .annual-month { grid-template-columns: 62px minmax(0, 1fr); gap: 15px; padding: 18px 0 24px; }
-  .annual-month-number { font-size: 30px; }
-  .annual-month-name { font-size: 10px; overflow-wrap: anywhere; }
-  .annual-production { margin-bottom: 38px; }
-  .annual-entry h4, .annual-production h4 { font-size: 16px; }
+  .annual-year-title { font-size: 24px; margin-bottom: 14px; }
+  .annual-list li { grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
+  .annual-event-title { font-size: 15px; }
+  .annual-list .history-detail { font-size: 13px; }
 }
 @media (max-width: 359px) {
-  .annual-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .annual-month { grid-template-columns: minmax(0, 1fr); gap: 15px; }
-  .annual-month-heading { display: flex; align-items: baseline; gap: 10px; }
+  .annual-list li { grid-template-columns: 1fr; gap: 3px; }
 }
